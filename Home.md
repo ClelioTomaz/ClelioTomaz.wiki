@@ -1,6 +1,6 @@
-# Heading 1 
+# Technical Writing : How to Write Software Documentation  
 
-How to do a table in github:
+How to do a table in GitHub:
 
 | col1 | col2 | col3 |
 --- | --- | ---
@@ -18,3 +18,4 @@ Example 01:
 ### Heading 3
 
 Welcome to the Cleliotomaz wiki!
+[cleliotsj@gmail.com](mailto:cleliotsj@gmail.com)
